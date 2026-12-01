@@ -98,3 +98,7 @@ Architecture Decision Records (ADRs) that freeze important boundaries and avoid 
 - `ADR-018-report-condition-integration.md` — proposal to surface the v1.1 conditions in the
   machine dossier, and the hash-table refresh it requires. Notes that `Cargo.lock` sits in both
   the ADR-012 and ADR-013 tables, so refreshing ADR-013 alone would silently break ADR-012.
+- `ADR-023-eas-on-tether-testnets.md` — deploy the official, ownerless EAS contracts on Plasma
+  and Stable testnets (none is listed officially), register ACTA's schema, anchor one root on
+  each and add both testnets to the anchor catalogue as experimental. Kit submitted, nothing
+  deployed yet; needs an operator-held throwaway account. The ratified verifier stays Base-only.

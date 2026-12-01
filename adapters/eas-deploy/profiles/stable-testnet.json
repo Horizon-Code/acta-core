@@ -1,0 +1,9 @@
+{
+  "profile": "stable-testnet",
+  "network": "eip155:2201",
+  "chain_id": 2201,
+  "rpc_url": "https://rpc.testnet.stable.xyz",
+  "explorer": "https://testnet.stablescan.xyz",
+  "source": "https://docs.stable.xyz/en/reference/connect (read 2026-12-01)",
+  "testnet": true
+}
