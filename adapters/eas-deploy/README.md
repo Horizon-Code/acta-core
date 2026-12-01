@@ -35,7 +35,7 @@ real. The key is read from the environment and never printed or written.
 
 ```bash
 git clone https://github.com/Horizon-Code/acta-core && cd acta-core/adapters/eas-deploy
-npm install
+npm ci
 
 read -rs ACTA_EAS_DEPLOYER_KEY && export ACTA_EAS_DEPLOYER_KEY   # paste the key; nothing is echoed
 
@@ -65,9 +65,13 @@ anchored, and they go into the repository in the ratification pass.
 ## Tests
 
 ```bash
-npm install && npm test    # full flow on a local chain with chain id 9746
+npm ci && npm test    # full flow on a local chain with chain id 9746
 ```
 
 Two defects were found and fixed while testing locally, both of which would also have hit a
 real chain: the contract address is now taken from the mined receipt instead of a nonce guessed
 before sending, and the confirmation count is read at call time.
+
+`package-lock.json` marks ganache's bundled `fsevents` as optional, so `npm ci` works on Linux
+and Windows. The lockfiles of `adapters/wdk-mcp/js` and `adapters/evm-settlement-check/js` have
+the same defect and need the same one-line fix in their next hash-table refresh.
