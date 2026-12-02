@@ -1,0 +1,23 @@
+{
+  "deployment_version": "acta.eas-deployment.v1",
+  "profile": "plasma-testnet",
+  "network": "eip155:9746",
+  "chain_id": 9746,
+  "eas_package": "@ethereum-attestation-service/eas-contracts@1.9.0",
+  "eas_version": "1.4.0",
+  "schema_registry": "0xd54d55fdce947a6c5aef27e2831041cb9397312a",
+  "schema_registry_tx": "0x9d510817eb17a1f7bf951346ce72d49a3f7360bec79440ec235e12150a1d723c",
+  "schema_registry_block": 40408321,
+  "eas": "0x85dc409a008955853942205e1ae44cdb42738d36",
+  "eas_tx": "0xdc79b91796cc365cb8ab417b464d8c5fee2b78d9d08365003a60b22d5f3bc14a",
+  "eas_block": 40408325,
+  "deployer": "0x2a148f6642f5d24af3d233be83a56d2e63b0c950",
+  "package_runtime_keccak256": {
+    "eas": "0xa937b8d84fb8d2ab05a99c58b3b92200aa38719796f4c3d4a4b892084fd4d24c",
+    "schema_registry": "0xf595e08f2d385b46e1cd07f978ea4d6e2f96b80f0e36fcfd6616f8b8278dce82"
+  },
+  "deployed_runtime_keccak256": {
+    "eas": "0x767790c259b0bbfeec03aab69e90795fa34f2b4f6031e6b1c0702476fcdf44f0",
+    "schema_registry": "0x05ae5a99263f66e72ca4632180e7d1c4091d07ed614ea3ce0b337d33931f0f55"
+  }
+}

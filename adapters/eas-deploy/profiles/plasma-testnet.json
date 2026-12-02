@@ -1,0 +1,9 @@
+{
+  "profile": "plasma-testnet",
+  "network": "eip155:9746",
+  "chain_id": 9746,
+  "rpc_url": "https://testnet-rpc.plasma.to",
+  "explorer": "https://testnet.plasmascan.to",
+  "source": "https://www.plasma.org/docs/plasma-chain/network-information/connect-to-plasma (read 2026-12-01)",
+  "testnet": true
+}

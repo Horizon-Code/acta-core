@@ -89,6 +89,15 @@ Architecture Decision Records (ADRs) that freeze important boundaries and avoid 
   local chain only. Parts B (anchor modularity, which would touch ADR-012 files) and C (EAS on
   the USD₮0 chains, unestablished) remain proposals.
 
+## Accepted anchor-catalogue amendment (EAS on Plasma testnet)
+
+- `ADR-023-eas-on-tether-testnets.md` — the official, ownerless EAS 1.9.0 contracts deployed by
+  the operator on Plasma testnet (`eip155:9746`), where none was listed; ACTA's schema
+  registered with the same UID as on Base Sepolia; the S11 root anchored and verified 12/12.
+  Accepted 2026-12-02, `experimental`, adding **Plasma testnet only** to the anchor catalogue.
+  Stable testnet not deployed (its faucet needs a mainnet balance). Checked by the kit; the
+  ratified Rust verifier stays Base-only.
+
 ## Proposed decisions awaiting operator review
 
 - `ADR-014-anchor-retention-policy-v1.md` — one retention rule for every anchor backend: what
