@@ -1,6 +1,14 @@
 # EAS on Tether's chains (testnets)
 
-Status: **implementation candidate** under Proposed ADR-023. Nothing has been deployed yet.
+Status: **implementation candidate** under Proposed ADR-023.
+
+**Deployed on Plasma testnet on 2026-12-02** by the operator: EAS
+`0x85dc409a008955853942205e1ae44cdb42738d36`, SchemaRegistry
+`0xd54d55fdce947a6c5aef27e2831041cb9397312a`, ACTA schema registered, and the S11 epoch root
+anchored in attestation `0x1cb903db99d22f6b99ed415a506f280ffd08b80f8fbdfaf91c2be5cc924a4da3`;
+`verify` returned `confirmed` on all twelve checks. Records: `deployments/plasma-testnet.json`
+and `evidence/plasma-testnet.s11-root.json`. **Stable testnet: not deployed** — its faucet
+requires 1 USDT0 on Stable mainnet, and no free route was found.
 
 There is no official deployment of the Ethereum Attestation Service on Plasma or Stable (checked
 on 2026-12-01 against the EAS repository's `deployments/`, docs.attest.org, and both chains'

@@ -7,8 +7,15 @@
 - Answers: ADR-022 part C, choosing option 2 (deploy EAS there) for testnets only
 - Measured inputs: report of 2026-12-01 (no official EAS on Plasma or Stable; all four public
   RPCs answer with the documented chain ids)
-- Implementation: **candidate present** in `adapters/eas-deploy/`. Nothing is deployed. It
-  does not ratify itself.
+- Implementation: **candidate present** in `adapters/eas-deploy/`. It does not ratify itself.
+- **Executed on Plasma testnet, 2026-12-02,** by the operator with a throwaway account funded
+  from OpenFaucet (0.05 XPL): EAS `0x85dc409a008955853942205e1ae44cdb42738d36`, SchemaRegistry
+  `0xd54d55fdce947a6c5aef27e2831041cb9397312a`, schema UID `0x1fbe…5f71`, S11 root anchored in
+  attestation `0x1cb903db…4da3` (tx `0x2964f056…2c1a`, block 40408561). `verify`: confirmed,
+  12/12. Independently re-read through the chain's public RPC: code present at both addresses,
+  EAS points at that registry, attestation carries the root, the schema and the attester.
+- **Not executed on Stable testnet:** its faucet requires 1 USDT0 on Stable mainnet; its
+  documented alternative (bridging from Sepolia) needs Sepolia funds with similar gates.
 
 ## Context
 
@@ -50,8 +57,7 @@ ADR-022's option 2 much cheaper than that ADR estimated.
 
 ## Fixed submission
 
-Left for the ratification pass, together with the deployment records and evidence files
-produced by the operator's run.
+Left for the ratification pass.
 
 - `adapters/eas-deploy/README.md`
 - `adapters/eas-deploy/package.json`
@@ -60,3 +66,5 @@ produced by the operator's run.
 - `adapters/eas-deploy/test/eas-deploy.test.cjs`
 - `adapters/eas-deploy/profiles/plasma-testnet.json`
 - `adapters/eas-deploy/profiles/stable-testnet.json`
+- `adapters/eas-deploy/deployments/plasma-testnet.json`
+- `adapters/eas-deploy/evidence/plasma-testnet.s11-root.json`

@@ -1,0 +1,21 @@
+{
+  "evidence_version": "acta.eas-anchor-evidence.v1",
+  "anchor_ref": {
+    "substrate": "eas",
+    "network": "eip155:9746",
+    "tx_id": "0x2964f056de7d9a495941bac28fb7cdc89c1b63b50987097d409db9b646512c1a",
+    "slot": 40408561,
+    "epoch_root": "9cfe115d882492e1fde900f9c20f41f0b05b6ff09e75412766354cc283f286f0"
+  },
+  "eas": {
+    "chain_id": 9746,
+    "contract_address": "0x85dc409a008955853942205e1ae44cdb42738d36",
+    "schema_registry_address": "0xd54d55fdce947a6c5aef27e2831041cb9397312a",
+    "schema_uid": "0x1fbe4ca64e41bb8503eafb480385306db0f8d18aa67c152839e4b50cd4325f71",
+    "attestation_uid": "0x1cb903db99d22f6b99ed415a506f280ffd08b80f8fbdfaf91c2be5cc924a4da3",
+    "attester": "0x2a148f6642f5d24af3d233be83a56d2e63b0c950",
+    "schema": "bytes32 epochRoot",
+    "resolver": "0x0000000000000000000000000000000000000000",
+    "revocable": false
+  }
+}
