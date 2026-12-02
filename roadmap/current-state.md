@@ -118,3 +118,8 @@
 - ADR-017, the implementation of both v1.1 profiles submitted on 2026-09-03, was ratified by
   the operator on 2026-11-28 on its seventeen-file hash set, unchanged since submission,
   lifecycle `experimental`. ADR-014 and ADR-018 remain Proposed.
+- On 2026-12-02 the operator deployed the official EAS contracts on Plasma testnet
+  (`eip155:9746`), registered ACTA's schema and anchored the S11 epoch root; the kit's
+  verification confirmed it on all twelve checks. ADR-023 adds Plasma testnet to the anchor
+  catalogue as experimental. It is the first anchor of an S10/S11 root; Base Sepolia's second
+  pass with a clean account is still pending, and Stable testnet is not deployed.
