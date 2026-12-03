@@ -1,7 +1,7 @@
 # WDK wallet MCP → ACTA connector (S11)
 
-Status: **implementation candidate** under Proposed ADR-021. Nothing here is binding until the
-operator ratifies it.
+Status: **Accepted**, lifecycle `experimental`. Ratified under ADR-021 (2026-11-27); the v1.1
+Profile crate it maps onto under ADR-017 (2026-11-28).
 
 Tether's Wallet Development Kit ships an MCP server, `wdk-mcp`, that lets an AI agent operate a
 self-custodial wallet: read balances, send, swap, bridge, sign. Its own documentation states
@@ -59,8 +59,10 @@ Found by running a real session against `wdk-mcp` 1.0.0-beta.9, not reasoned.
    whose record is evidence about itself.
 2. **The record is only as safe as where its root goes.** The proxy runs beside the agent.
    Whoever controls that machine can rebuild the session and seal it again. Protection starts
-   when the epoch root leaves the machine — a counterparty's copy or an anchor. Nothing here is
-   anchored.
+   when the epoch root leaves the machine — a counterparty's copy or an anchor. Running the
+   proxy anchors nothing. The S11 demonstrator's root was published once, on Plasma testnet
+   (ADR-023, attestation `0x1cb903db…4da3`), with a throwaway account; that shows the path
+   works, not that live sessions are protected.
 3. **Human approval is invisible.** Approval dialogs live in the AI client and never cross the
    MCP wire, so `human_authorization_recorded` is never emitted. Its absence means "not
    observable here", not "nobody approved".

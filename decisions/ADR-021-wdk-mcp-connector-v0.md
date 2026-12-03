@@ -5,6 +5,7 @@
 - Accepted: 2026-11-27 by the operator under ADR-001
 - Ratified submission commit: `4c6cd51ae99847cd305a2aa9c18abfa4fc01996c`
 - Table refreshed and re-ratified: 2026-12-03 (see «Table refresh history»)
+- Second table refresh: **proposed 2026-12-03, pending operator re-ratification**
 - Lifecycle status: `experimental`
 - Directional prerequisite: Accepted ADR-015 (`ai_agent` Profile v1.1 vocabulary)
 - Precedent: the OpenWorker connector (S9)
@@ -87,7 +88,7 @@ Fixed at commit `4c6cd51ae99847cd305a2aa9c18abfa4fc01996c`.
 
 | File | SHA-256 |
 |---|---|
-| `adapters/wdk-mcp/README.md` | `516c0de299ddcc8c44d53fcfbf010f78101abcd35d336cdb720c564efbda9d0d` |
+| `adapters/wdk-mcp/README.md` | `b2bcc6219b275968c1c65cb64515046b7fccd965c216a5b02b3834df67612ecd` |
 | `adapters/wdk-mcp/js/package.json` | `f994b292c4511b5a15c99c8b34bb898975cacc173e99546fcf4ad2419f5b7e2b` |
 | `adapters/wdk-mcp/js/package-lock.json` | `009b54da8003c1beaead1a32b4fdc27731de769e0b468571fc84095a3cca5995` |
 | `adapters/wdk-mcp/js/src/recorder.mjs` | `7f65e79a8836cbb5753e7c1dd476916ceef56748af6a04262f62d2a40bcbe566` |
@@ -118,6 +119,17 @@ Fixed at commit `4c6cd51ae99847cd305a2aa9c18abfa4fc01996c`.
   Checked on Linux: `npm ci` succeeds and the package tests pass. Re-ratified by the
   operator on 2026-12-03 over the refreshed table, against commit
   `bcc7e55`. The other 18 entries are unchanged and stay ratified.
+- **2026-12-03 (second) — `adapters/wdk-mcp/README.md`.** Previous hash
+  `516c0de299ddcc8c44d53fcfbf010f78101abcd35d336cdb720c564efbda9d0d`; current hash
+  `b2bcc6219b275968c1c65cb64515046b7fccd965c216a5b02b3834df67612ecd`. Reason: the README still described itself as an
+  implementation candidate under Proposed ADR-021, and said nothing here is anchored. Two
+  statements change: the status line now names the ratified ADRs (021, and 017 for the v1.1
+  crate), and limit 2 says running the proxy anchors nothing while the S11 demonstrator's root
+  was published once on Plasma testnet (ADR-023). No other text, no code and no fixture
+  changes. **Pending operator re-ratification.** The other 18 entries are unchanged and stay
+  ratified.
+  Note on the text below: the «Ratification» section says ADR-017 «remains Proposed»; it was
+  Accepted on 2026-11-28. That paragraph is left as ratified.
 
 ## Ratification
 

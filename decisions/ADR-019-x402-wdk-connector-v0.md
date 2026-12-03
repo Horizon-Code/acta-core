@@ -4,6 +4,7 @@
 - Date: 2026-11-27
 - Accepted: 2026-11-27 by the operator under ADR-001
 - Ratified submission commit: `fad13ef0ee6788e0d429a9bee9fc5fd53203233d`
+- Table refresh: **proposed 2026-12-03, pending operator re-ratification** (see «Table refresh history»)
 - Lifecycle status: `experimental`
 - Directional prerequisite: Accepted E-9 (ACTA as the evidence layer between authorization and
   settlement), Accepted ADR-010 and ADR-011
@@ -113,7 +114,7 @@ Fixed at commit `fad13ef0ee6788e0d429a9bee9fc5fd53203233d`.
 
 | File | SHA-256 |
 |---|---|
-| `adapters/x402-wdk/README.md` | `657eccbeaf3d6d0fd22c9a6c586c882ca684474c05fced6f3e6d97d5287388e9` |
+| `adapters/x402-wdk/README.md` | `18f9294d419ab13f02972b1a051343fa07efdc22b8c1252a64d0ce8f961ecfea` |
 | `adapters/x402-wdk/js/package.json` | `b04139050780d9d1494d309f9576c6ae66b1d1f34a72a0009a9e2c606299b3d2` |
 | `adapters/x402-wdk/js/package-lock.json` | `981d79743fc22f9a1721abfbcc645f59847c788f923fe5283cf46d765f7cfed2` |
 | `adapters/x402-wdk/js/src/recorder.mjs` | `99788b36799df9497250a3c53bac90d22ec656a3c3c80299ba5a89d69ed5f101` |
@@ -131,6 +132,19 @@ Fixed at commit `fad13ef0ee6788e0d429a9bee9fc5fd53203233d`.
 | `demos/s10-x402-wdk/Cargo.lock` | `60d7e8358fd94cf652e716268b872e316a8bf1baf1094d9bdec5102f8252283f` |
 | `demos/s10-x402-wdk/src/main.rs` | `2d1a28dbecf56e0d118ca677a2dd8973c3c85c7d69be8672b06228369fc75c34` |
 | `demos/s10-x402-wdk/README.md` | `8ed3a356f75de903cfdb6b6abebf7175f00127a2f276da44e5f9590b2ff98125` |
+
+### Table refresh history
+
+- **2026-12-03 — `adapters/x402-wdk/README.md`.** Previous hash
+  `657eccbeaf3d6d0fd22c9a6c586c882ca684474c05fced6f3e6d97d5287388e9`; current hash
+  `18f9294d419ab13f02972b1a051343fa07efdc22b8c1252a64d0ce8f961ecfea`. Reason: the README still described itself as an
+  implementation candidate under Proposed ADR-019 and ADR-020, and said the on-chain settlement
+  check was not built. Two statements change: the status line now names the ratified ADRs
+  (019, 020, and 017 for the v1.1 crate), and limit 1 points to `adapters/evm-settlement-check/`
+  (ADR-022 part A, local chain only). No other text, no code and no fixture changes. **Pending
+  operator re-ratification.** The other 17 entries are unchanged and stay ratified.
+  Note on the text below: the «Ratification» section says ADR-017 «remains Proposed»; it was
+  Accepted on 2026-11-28. That paragraph is left as ratified.
 
 ## Ratification
 
