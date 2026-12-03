@@ -4,7 +4,7 @@
 - Date: 2026-11-27
 - Accepted: 2026-11-28 by the operator under ADR-001
 - Ratified submission commit: `3d9ae8e4e6a5d332ea80219026f5ad627dbdab43`
-- Table refresh: **proposed 2026-12-03, pending operator re-ratification** (see «Table refresh history»)
+- Table refreshed and re-ratified: 2026-12-03 (see «Table refresh history»)
 - Lifecycle status: `experimental`
 - Operator instructions of 2026-11-27 that this answers: "make anchoring modular; we will
   anchor to both when the time comes", and the authorization to check the payment on the chain
@@ -149,8 +149,9 @@ Fixed at commit `3d9ae8e4e6a5d332ea80219026f5ad627dbdab43`.
   (macOS only) as required, so `npm ci` stopped with `EBADPLATFORM` on Linux and Windows. The
   only change is `"optional": true` on that entry, as already done in `adapters/eas-deploy`. No
   version, integrity value or resolved package changes; nothing installed on macOS changes.
-  Checked on Linux: `npm ci` succeeds and the package tests pass. **Pending operator
-  re-ratification.** The other 15 entries are unchanged and stay ratified.
+  Checked on Linux: `npm ci` succeeds and the package tests pass. Re-ratified by the
+  operator on 2026-12-03 over the refreshed table, against commit
+  `bcc7e55`. The other 15 entries are unchanged and stay ratified.
 
 ## Ratification
 

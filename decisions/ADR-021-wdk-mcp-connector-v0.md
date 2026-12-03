@@ -4,7 +4,7 @@
 - Date: 2026-11-27
 - Accepted: 2026-11-27 by the operator under ADR-001
 - Ratified submission commit: `4c6cd51ae99847cd305a2aa9c18abfa4fc01996c`
-- Table refresh: **proposed 2026-12-03, pending operator re-ratification** (see «Table refresh history»)
+- Table refreshed and re-ratified: 2026-12-03 (see «Table refresh history»)
 - Lifecycle status: `experimental`
 - Directional prerequisite: Accepted ADR-015 (`ai_agent` Profile v1.1 vocabulary)
 - Precedent: the OpenWorker connector (S9)
@@ -115,8 +115,9 @@ Fixed at commit `4c6cd51ae99847cd305a2aa9c18abfa4fc01996c`.
   (macOS only) as required, so `npm ci` stopped with `EBADPLATFORM` on Linux and Windows. The
   only change is `"optional": true` on that entry, as already done in `adapters/eas-deploy`. No
   version, integrity value or resolved package changes; nothing installed on macOS changes.
-  Checked on Linux: `npm ci` succeeds and the package tests pass. **Pending operator
-  re-ratification.** The other 18 entries are unchanged and stay ratified.
+  Checked on Linux: `npm ci` succeeds and the package tests pass. Re-ratified by the
+  operator on 2026-12-03 over the refreshed table, against commit
+  `bcc7e55`. The other 18 entries are unchanged and stay ratified.
 
 ## Ratification
 
