@@ -79,6 +79,8 @@ Architecture Decision Records (ADRs) that freeze important boundaries and avoid 
   as transmitted and a mapper turns the session into `ai_agent` v1.1 events. It never approves
   or blocks. Accepted 2026-11-27 with `experimental` lifecycle on its fixed nineteen-file hash
   set; the mapping rests on ADR-017, Accepted 2026-11-28.
+  Table refreshed and re-ratified 2026-12-03 for one lockfile line (`fsevents` marked optional
+  so `npm ci` works on Linux and Windows).
 
 ## Accepted S12 decision (settlement check)
 
@@ -88,6 +90,8 @@ Architecture Decision Records (ADRs) that freeze important boundaries and avoid 
   2026-11-28 with `experimental` lifecycle on its fixed sixteen-file hash set; exercised on a
   local chain only. Parts B (anchor modularity, which would touch ADR-012 files) and C (EAS on
   the USD₮0 chains, unestablished) remain proposals.
+  Table refreshed and re-ratified 2026-12-03 for one lockfile line (`fsevents` marked optional
+  so `npm ci` works on Linux and Windows).
 
 ## Accepted anchor-catalogue amendment (EAS on Plasma testnet)
 

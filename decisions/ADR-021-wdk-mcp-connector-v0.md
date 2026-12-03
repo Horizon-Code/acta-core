@@ -4,6 +4,7 @@
 - Date: 2026-11-27
 - Accepted: 2026-11-27 by the operator under ADR-001
 - Ratified submission commit: `4c6cd51ae99847cd305a2aa9c18abfa4fc01996c`
+- Table refreshed and re-ratified: 2026-12-03 (see «Table refresh history»)
 - Lifecycle status: `experimental`
 - Directional prerequisite: Accepted ADR-015 (`ai_agent` Profile v1.1 vocabulary)
 - Precedent: the OpenWorker connector (S9)
@@ -88,7 +89,7 @@ Fixed at commit `4c6cd51ae99847cd305a2aa9c18abfa4fc01996c`.
 |---|---|
 | `adapters/wdk-mcp/README.md` | `516c0de299ddcc8c44d53fcfbf010f78101abcd35d336cdb720c564efbda9d0d` |
 | `adapters/wdk-mcp/js/package.json` | `f994b292c4511b5a15c99c8b34bb898975cacc173e99546fcf4ad2419f5b7e2b` |
-| `adapters/wdk-mcp/js/package-lock.json` | `c5d75e88c0ddbc46c6b8321656cce5be4c299a8bc48c0ccf4c26b289dc4036f3` |
+| `adapters/wdk-mcp/js/package-lock.json` | `009b54da8003c1beaead1a32b4fdc27731de769e0b468571fc84095a3cca5995` |
 | `adapters/wdk-mcp/js/src/recorder.mjs` | `7f65e79a8836cbb5753e7c1dd476916ceef56748af6a04262f62d2a40bcbe566` |
 | `adapters/wdk-mcp/js/bin/acta-mcp-proxy.mjs` | `78ce3c9c7ad8a0d9dd9228600d9b69a42209a26532518a7ee6f1549a175a95ed` |
 | `adapters/wdk-mcp/js/test/recorder.test.mjs` | `73c7759078439349ac3c274ba433af6ad2f694a3ab21023018c00ed36660b769` |
@@ -105,6 +106,18 @@ Fixed at commit `4c6cd51ae99847cd305a2aa9c18abfa4fc01996c`.
 | `demos/s11-wdk-mcp/Cargo.lock` | `06affcabcea1a3c91a781273fc832fc015d1242c3083e99b85bf096fce0b5b90` |
 | `demos/s11-wdk-mcp/src/main.rs` | `e4a2ab2fa0a63dcb7e49488469ba5d095f82bcd400ff0ff9f9455dbbae911275` |
 | `demos/s11-wdk-mcp/README.md` | `6cf9c125b433cbf8cdee1eaec23cac93f3f4cbcaa745e6701a556357b8a61f6f` |
+
+### Table refresh history
+
+- **2026-12-03 — `adapters/wdk-mcp/js/package-lock.json`.** Previous hash
+  `c5d75e88c0ddbc46c6b8321656cce5be4c299a8bc48c0ccf4c26b289dc4036f3`; current hash
+  `009b54da8003c1beaead1a32b4fdc27731de769e0b468571fc84095a3cca5995`. Reason: the lockfile marked `node_modules/ganache/node_modules/fsevents`
+  (macOS only) as required, so `npm ci` stopped with `EBADPLATFORM` on Linux and Windows. The
+  only change is `"optional": true` on that entry, as already done in `adapters/eas-deploy`. No
+  version, integrity value or resolved package changes; nothing installed on macOS changes.
+  Checked on Linux: `npm ci` succeeds and the package tests pass. Re-ratified by the
+  operator on 2026-12-03 over the refreshed table, against commit
+  `bcc7e55`. The other 18 entries are unchanged and stay ratified.
 
 ## Ratification
 
