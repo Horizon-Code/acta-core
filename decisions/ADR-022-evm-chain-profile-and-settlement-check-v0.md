@@ -4,6 +4,7 @@
 - Date: 2026-11-27
 - Accepted: 2026-11-28 by the operator under ADR-001
 - Ratified submission commit: `3d9ae8e4e6a5d332ea80219026f5ad627dbdab43`
+- Table refresh: **proposed 2026-12-03, pending operator re-ratification** (see «Table refresh history»)
 - Lifecycle status: `experimental`
 - Operator instructions of 2026-11-27 that this answers: "make anchoring modular; we will
   anchor to both when the time comes", and the authorization to check the payment on the chain
@@ -127,7 +128,7 @@ Fixed at commit `3d9ae8e4e6a5d332ea80219026f5ad627dbdab43`.
 | `adapters/evm-settlement-check/contracts/TestToken.sol` | `dd74466e50bca29593716bbb3134404442c56f8dfbffca547b2442672515de12` |
 | `adapters/evm-settlement-check/contracts/TestToken.json` | `593c13fe48e53b6834a59447f291838f8b1262ac371aee9a2af2a4e8ab05d484` |
 | `adapters/evm-settlement-check/js/package.json` | `1dfad8818ff51f3848ce207b63ff3ea198a3688aa565acc75317bf88db1faeda` |
-| `adapters/evm-settlement-check/js/package-lock.json` | `7c791dc014c18ca309f89f189b3a66ced3b3fc5afa5bd2720a3796262317172b` |
+| `adapters/evm-settlement-check/js/package-lock.json` | `8040f90518e61292294cdd1a4c423c79ca94f421c274e6c65b03a302b6585f1f` |
 | `adapters/evm-settlement-check/js/scripts/compile.mjs` | `4e4c87b1f5c3871df1dfae3b4415c7d20a8980a3710582026e53851f620f0f00` |
 | `adapters/evm-settlement-check/js/scripts/generate-fixtures.mjs` | `90c6437e6a35b7195677c393726c9701937f3c8e97df242326a4ad4587d591bb` |
 | `adapters/evm-settlement-check/js/scripts/live-check.mjs` | `73b6182d37304650dcac0f30009c6ffd4d564f5a78e3d74eb515a902fb705800` |
@@ -139,6 +140,17 @@ Fixed at commit `3d9ae8e4e6a5d332ea80219026f5ad627dbdab43`.
 | `adapters/evm-settlement-check/rust/src/lib.rs` | `6f17a30743f107e4a7aaad537ae7d2dcc9477f249f8026d8f81831636e7996b0` |
 | `adapters/evm-settlement-check/rust/tests/check_v0.rs` | `58fa1f4c5139d4808c93543db6cb03bb312971082690e29f12f7445e4ad54da1` |
 | `adapters/evm-settlement-check/rust/examples/check.rs` | `eda69ee000ec345673bae3d03185061c5747a45c93c8c4b377c38db326d297f6` |
+
+### Table refresh history
+
+- **2026-12-03 — `adapters/evm-settlement-check/js/package-lock.json`.** Previous hash
+  `7c791dc014c18ca309f89f189b3a66ced3b3fc5afa5bd2720a3796262317172b`; current hash
+  `8040f90518e61292294cdd1a4c423c79ca94f421c274e6c65b03a302b6585f1f`. Reason: the lockfile marked `node_modules/ganache/node_modules/fsevents`
+  (macOS only) as required, so `npm ci` stopped with `EBADPLATFORM` on Linux and Windows. The
+  only change is `"optional": true` on that entry, as already done in `adapters/eas-deploy`. No
+  version, integrity value or resolved package changes; nothing installed on macOS changes.
+  Checked on Linux: `npm ci` succeeds and the package tests pass. **Pending operator
+  re-ratification.** The other 15 entries are unchanged and stay ratified.
 
 ## Ratification
 
