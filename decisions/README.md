@@ -66,6 +66,8 @@ Architecture Decision Records (ADRs) that freeze important boundaries and avoid 
   reported as a finding and never adjudicated. Accepted 2026-11-27 with `experimental` lifecycle
   on its fixed eighteen-file hash set. Does not claim settlement, identity or anchoring; its
   v1.1 refusal path rests on ADR-017, Accepted 2026-11-28.
+  Table refresh proposed 2026-12-03 for its README (status line and settlement-check pointer),
+  pending operator re-ratification.
 - `ADR-020-evidence-transport-hypercore-v0.md` — carries the seller's bundles to the buyer over
   a Hypercore, as a channel and never as custody: measured, its writer can rewrite history and
   a reader adopts it silently. The reader keeps a checkpoint and a later comparison reports the
@@ -81,6 +83,8 @@ Architecture Decision Records (ADRs) that freeze important boundaries and avoid 
   set; the mapping rests on ADR-017, Accepted 2026-11-28.
   Table refreshed and re-ratified 2026-12-03 for one lockfile line (`fsevents` marked optional
   so `npm ci` works on Linux and Windows).
+  Second table refresh proposed 2026-12-03 for its README (status line and anchoring note),
+  pending operator re-ratification.
 
 ## Accepted S12 decision (settlement check)
 

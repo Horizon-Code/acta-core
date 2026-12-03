@@ -1,7 +1,8 @@
 # x402 / WDK → ACTA connector (S10)
 
-Status: **implementation candidate** under Proposed ADR-019 (connector) and Proposed ADR-020
-(transport). Nothing here is binding until the operator ratifies it.
+Status: **Accepted**, lifecycle `experimental`. The connector is ratified under ADR-019 and the
+evidence transport under ADR-020 (both 2026-11-27); the v1.1 Profile crate it maps onto under
+ADR-017 (2026-11-28).
 
 x402 lets one agent pay another over HTTP: the seller answers `402` with its terms, the buyer
 signs a payment authorization with its wallet, the seller does the work and asks a facilitator
@@ -50,8 +51,10 @@ Found by running a real exchange, not reasoned. None is worked around, because e
 workaround would assert something the evidence does not support.
 
 1. **`settlement_observed` is not proof of payment.** The buyer sees a receipt header that the
-   seller relayed. Checking it against a chain is a separate adapter and is not built. The
-   retained fixtures come from a stand-in facilitator: the transaction hash in them is made up.
+   seller relayed. Checking it against a chain is a separate adapter,
+   `adapters/evm-settlement-check/` (ADR-022, part A), exercised on a local chain only. The
+   retained fixtures here come from a stand-in facilitator: the transaction hash in them is made
+   up.
 2. **These bundles are not anchored.** ACTA anchors epoch roots on Base Sepolia through the EAS
    adapter, and that tool attaches an anchor to these bundles without breaking verification
    (checked with stand-in evidence). No root from this connector has been published.
